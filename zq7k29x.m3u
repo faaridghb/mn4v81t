@@ -1,26 +1,26 @@
 #EXTM3U
 #EXTINF:-1 aspect-ratio="original",AzTV
-https://str.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8?token=F8XgAeFqz5z18nMju32Q9A/1797013901|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8?token=SJnSbMw2kTQpsO1AoAyP2w/1797021122|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Xazar_TV_Logo.png/250px-Xazar_TV_Logo.png" aspect-ratio="original",Xezer TV
-https://str.yodacdn.net/xazartv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjEwNSwiZXhwIjoxNzk3MDEzOTA1LCJqdGkiOiI5NDU4OTE0YzIzNjhjN2I4In0.et45oAcNjWcgYQ9qNpmBbl9y6pgaa4n-Bx-4DYp1STI|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/xazartv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5MzM3LCJleHAiOjE3OTcwMjExMzcsImp0aSI6Ijg5NWYzYzM1ZjllZTkxMTgifQ.obMXLxVZlgx6g5ReDBYT81iN2ZTDYu_tqDOEfQtcsn0|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://www.arbtv.az/assets/uploads/events/1.arbtv.png&w=250" aspect-ratio="original",ARB
-https://str.yodacdn.net/arb/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjEwNywiZXhwIjoxNzk3MDEzOTA3LCJqdGkiOiJhODliNzg4ZWQwNDc3MzhlIn0.LeiNW__urMeSmgMrbcz9qvhq4sLJW5jDmjFBqR5kA_w|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/arb/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5MzQzLCJleHAiOjE3OTcwMjExNDMsImp0aSI6ImZmMDZjNDQ3MGQ5ZWUzYzcifQ.GoHcH-r8ZjMF8E3s9vS1ROd4ujKGIZG4UnaSkT5iESs|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/%C4%B0ctimai_TV_%282019-2020%29.png/250px-%C4%B0ctimai_TV_%282019-2020%29.png" aspect-ratio="original",İctimai TV
 https://live.itv.az/itv.m3u8?bandwidth=3900&shift=0
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Baku_TV_%282018%29.png/250px-Baku_TV_%282018%29.png" aspect-ratio="original",Baku TV
-https://str.yodacdn.net/bakutv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjEwOSwiZXhwIjoxNzk3MDEzOTA5LCJqdGkiOiIyYzI1YTA5NGNlMDY5ODdiIn0.7G0xHMDDWVIgy6jQ1e3AzAwKmuwYHXBMOxb-TH3nVtE|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/bakutv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5MzQ2LCJleHAiOjE3OTcwMjExNDYsImp0aSI6ImFkMDdmYWY1ZTA3MTA0NmQifQ.GErg-dmC8DvSFscFj-iq_W9p-rhfIdhgFZxGiiGxnng|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Real_TV_loqosu_%282018%29.png/250px-Real_TV_loqosu_%282018%29.png" aspect-ratio="original",Real TV
-https://str.yodacdn.net/real/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjExMSwiZXhwIjoxNzk3MDEzOTExLCJqdGkiOiI1YzBlMzZjY2Y3MWFhMjA0In0.GmivddxnAABSIhCK5o-XiDEYIM2X_T-ijDVD-DiN9mI|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/real/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5MzQ5LCJleHAiOjE3OTcwMjExNDksImp0aSI6Ijc2MzRlNmI1MThjOTQ4ZDUifQ.1Ron5njCv9JdrrFpk8H6HfaXg002X0SVsSunQD0k9wY|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://apagroup.az/storage/news/one/65e5c5252a1fc65e5c5252a1fd170955702965e5c5252a1fa65e5c5252a1fb.jpg&w=250" aspect-ratio="original",APA TV
-https://str.yodacdn.net/apatv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjEyOSwiZXhwIjoxNzk3MDEzOTI5LCJqdGkiOiI2NzlmMjc1MWI1YmU4MTllIn0.UrEjNeerGktV75buJ9IS-GXhkcl9U36dde1nTDgCEwQ|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/apatv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5MzcwLCJleHAiOjE3OTcwMjExNzAsImp0aSI6IjQyZmU3ZDdmNWY5ZWU3ZjcifQ.ZLLLqvDCqc4saE7bF4COY8NTula5xXdo8W_2VuF_ghg|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://tmb.tv/wp-content/uploads/2025/01/tmbtaz-png.png&w=250" aspect-ratio="original",TMB Azerbaycan
-https://str.yodacdn.net/tmbaz/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjEzMiwiZXhwIjoxNzk3MDEzOTMyLCJqdGkiOiI0Y2JlYmJiNGE2MzgzYzZkIn0.r6YCqNgZ6JfGfAw71N5u6_aQFfG1TJTdqHEuVvE9IlM|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/tmbaz/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5Mzc4LCJleHAiOjE3OTcwMjExNzgsImp0aSI6Ijc3ODkwYzhhMjJmZTE3ZWQifQ.0X4sOT4aCU8q_o4k7BhV-9bvo6ZwUGpCmErja1-_6QQ|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/M%C9%99d%C9%99niyy%C9%99t_TV_%282019%29.png/250px-M%C9%99d%C9%99niyy%C9%99t_TV_%282019%29.png" aspect-ratio="original",Medeniyyet Tv
-https://str.yodacdn.net/medeniyyettele/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjE2NywiZXhwIjoxNzk3MDEzOTY3LCJqdGkiOiI5ZjZmZTVkM2M2NjNlNGJiIn0.w9uYRjQmsou3F62dd7R1plKofG4zit1lUlOby11xzqs|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/medeniyyettele/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5NDE1LCJleHAiOjE3OTcwMjEyMTUsImp0aSI6ImQ5ODQyMzU4ZGNkNWZhMjUifQ.wDkvhytdjW5ZQHxSfS_NM7ztXKzMjnBGXJfnSWwlFD0|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 aspect-ratio="original",Space TV
-https://str.yodacdn.net/space/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjE2OSwiZXhwIjoxNzk3MDEzOTY5LCJqdGkiOiJkMjY3MWMxNzFmZDFjYzY0In0.ai_QaB_xELptl3egmQ1LemwMHNYBhGK6Tq7jW3WNHfk|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/space/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5NDE2LCJleHAiOjE3OTcwMjEyMTYsImp0aSI6IjUwZjRhYWI4OTA5NGNkZDMifQ.3aOSr964Y8i-KZjx_qrpT81TmIVNUNbSNo6VmD6vtMY|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/a/a1/MTV_Azerbaijan_Logo.png/250px-MTV_Azerbaijan_Logo.png" aspect-ratio="original",MTV Azerbaijan
-https://str.yodacdn.net/mtvaz/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMy40Mi4xNTcuMTQ1IiwidWFoIjoiYzU0NDRmMzU2MGYxMzdmNiIsImlhdCI6MTc5NzAxMjE3MSwiZXhwIjoxNzk3MDEzOTcxLCJqdGkiOiI5YjZlNGRjNDM3YzM5MjMyIn0.5yGGKsex_7gu6pLkAyzmNpLHpd7W3QrogthA8-KKIhg|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
+https://str.yodacdn.net/mtvaz/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiMTcyLjIwMy4yMTUuOTYiLCJ1YWgiOiJjNTQ0NGYzNTYwZjEzN2Y2IiwiaWF0IjoxNzk3MDE5NDIyLCJleHAiOjE3OTcwMjEyMjIsImp0aSI6IjQzMjQ3NzE3MTdiMWZhYzUifQ.fWveG5KLjlkq_1c_awjZQLEUD5pNZcYeBbEIShRLphw|Origin=https://yodaplayer.yodacdn.net/&Referer=https://yodaplayer.yodacdn.net/&User-Agent=Mozilla/5.0
 #EXTINF:-1 aspect-ratio="original",ATV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/az/thumb/0/04/CBC_Sport_TV_loqo.png/250px-CBC_Sport_TV_loqo.png" aspect-ratio="original",CBC Sport
@@ -30,23 +30,23 @@ https://trt.daioncdn.net/trt-1/master.m3u8?app=clean
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/4/4e/Kanal_D.png/250px-Kanal_D.png" aspect-ratio="original",Kanal D
 https://host3.onlineradyotv.net:8081/kanald/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/6/68/Tv8_Yeni_Logo.png/250px-Tv8_Yeni_Logo.png" aspect-ratio="original",TV8
-https://tv8.daioncdn.net/tv8/tv8_720p.m3u8?&sid=8zsh71g9ox6n&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
+https://tv8.daioncdn.net/tv8/tv8_480p.m3u8?&sid=8zsrz209pgj9&app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Logo_of_Show_TV.png/250px-Logo_of_Show_TV.png" aspect-ratio="original",Show TV
 https://yayin2.canlitv.fun/live/showtv.stream/chunklist_w2090257707.m3u8?hash=4b1c6f1b26a8f5c00d2f4cc01662890f
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Show_Turk_logo.svg/250px-Show_Turk_logo.svg.png" aspect-ratio="original",Show Türk
-https://ciner.daioncdn.net/showturk/showturk.m3u8?app=web&ppid=7afceb74f24175bdf73469a0c1fec764&dfp_paln=AQzzBGQENtAOSRim9fV8D6k7zwPsJxFo_PDo-KH0nrSMQ7ke_XeXQ2_vFM94GBtfUkk0uy-gfNQZA6vmEf6zJz_2iqbyNbDQkLE9HOYr73VXU0ohhUqR2_YQiNyiNjL-Mmywwa_-nyPxiQkaiJ-vOc-XdCeRJ0AI3xaFrnTSBAhOYcC507taE2PouEg9kaG6tWse7aZ6QSh2vJAbstzuET54WXSlvIPUWFTQmOOE5Xlx7_rg3-K8otpJe7H066MVocqjjatAMaA7dThMMTX5n20AXsXRB-am8yOIFgt43l2qP0OPapIwlMoa0XlrmHTMVwN1xofK-bo74uZZ0O0EO6uQoL1ca9yD5tRPng6vJbPi2ertc1EQE1Jb-X0DQrcfe56qf1k1momUH03bhYn6isQdtaY4qe5fUMHpj7TN7lt-0suW9UgEC-DQFB-KBsKWDfwsWYtc-PrOrOV2j51Ea5FDWTDpOkivUa1he-PsHTbX_o3hp9uA47JEhRZoG0oMIovvbq3tqEDI2flH0urpNGwKQJIQ1EzNp8uP63JFKyFxHvYu_hVdvDW9j-SFFFWyoFOwxpuP5sfd1B61h4QzsqAeOTgv2HKKI_fBSuL5mNvdJbXSDQNiplxkmH2O4ydiU3jlOUTklgT52OCbKBsAQkv04IYiD_uI_K0iuJA6i87oV_zhY6vmD3H9LL3RNk42xiAKbx4GzjH6rq_4O0Yf7d3c4TBvq5nlm7Ol4fC937IrvFPMjbvzdmnBhO3ArGlB-4RR5EOdjFC9_1KaN1b-QHbv_nDNjnwPvgDcFpRJvmn4qFDNyC2-MfbHv2e1p6E0Nqpub5xLkWPr4v02r0BvtHfpPM_ZkRwFzsdo3Z534tCyjbFXQB7FdoOSULbIXKqHvl94fpZSkQr3tVyxaw_39b68-Jrvv4Ea9gq--dEISuSC1lASdX2tpTq6qj0PkSuwVQ355f4xc6Av2pfaeTynOVGSfKjv7BkAQxd45Gfax8cEuLozk0pX3RKtTvQufjPN4d7xS5_ImkkrWCt2DQ_3CEUsCpIFZl3UIyRm8oGKlHFdAcaEGI_Ifww0fHMkh6fb3TyQuZnzOO5sZHRkL_HafEk9zCj2U-NFF3uaQ0Qu76FjyrYz8CWZUNlOHySA6PfsJVvHDMSz8evjVJz1bDQqG3bsGsZdLgE562kb9B0-HWC8udSGmyaHO-Ct5YJPCyVB600v8coEDir04LvW9JFI89TLlmujZGOSkfbFHA..
+https://ciner.daioncdn.net/showturk/showturk_1080p.m3u8?ex=0&sid=8zss0tolvpy8&app=3a516c79-a14a-4585-9204-9080fb8ecb61&ce=2
 #EXTINF:-1 aspect-ratio="original",Show Max
-https://ciner-live.ercdn.net/showmax/showmax_720p.m3u8?e=1797019439&st=3gpW8jcslWnuD0kv8LBaxw&tv=1
+https://ciner-live.ercdn.net/showmax/playlist.m3u8?e=1797026689&st=vkJEcITCxgBfxkASzHjtpA&tv=1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/9/92/Star_TV_.png/250px-Star_TV_.png" aspect-ratio="original",Star TV
-https://dogus.daioncdn.net/startv/startv.m3u8?ce=3&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718&token=anF0NW1GdzRGWStVOWZUNnFnMlkveUtOa0dMcnhzS2xWdThrYS82UE8zcz0=&dfp_paln=AQzzBGQEZvWk49UGDTWpYcL421nze0WnVVGRbUZsSYT2upeck6uC9FHCP0r03p4wcSXb2mhLD6CpOmi_GusWdkjUxDNoVR34DPfcscRjJk3vsX0L2JfFnTRQ-GUYs20m_CDnwbAOeh__lQD5xl51e87RwE7k8jOBJZNLxRtiE5zbQYcH3Rcd0c_9Mky-_bS4mP8xCGJJBpDqdOYw-Df0pdCzLKA_TH7rJeriI5mljSLUeGkber830PGsg1FmyXFDcJJjNzeEdjE2xVJykKBfob0PeNMYzv-5njXPyZuIAXZrgFmTQQmuZsGoD3DSjw8_DkQihs2cnB9f4ANBrq9poRSOQV3IPbSYJlQyvCmU12RzK2ZjqaVeOpvQYW1TgTakw13_-pGOw_gh_JbVtByL38sbfCe3mGst84Zw7rrvifaSsnoTpRbyKTFOx33P2vh3LlXvrBCMyEIaV-xzToTZlxM5cckVAb4XHeLj3aYgl7Nk7oHSbruCGLvRIyg9cXenIS-_6AWQJ_Sv8lGuOLOY_JR8tDopLaY5NorzIZVUda1ef7GJhahXUIWgGHUO-25BwFq3iW-SRV6NfAxgMLanMk4HoHwtsG9KNi19GIZkxordysSmhRRF2KdVzUJfFVV82uJjyPN2B11uVcQRmTrt3x15WkIR8-QUK3hOoaCEJx2J25riLxTXjKg8zXe3RABTS1EnBYBZQlM0xvLjwWn3u1aSuht6--T01tBEw78gQuE6Ts5cWPnWOKLx5acch5-GwofOC-85I4Nd4ABjbIQ905RWM77ZMtYmy_Q8uxI9VVlTAGqJ0fsP8TuevGXHI8GB5-mYvBmvsuuvDMzuTtiebGgkGulDKhUMK8Z1Bs-W-Jaxv33q1HeuMuzR9tIUCoxMDv7E_yIJI_wLspIhKZQcmkXg17YdhkZv7ZjIKYCefCqJdvR7v-D-kfn6URW_KJHa4j7AAkk16pZSRvfwAlwK2bBHJHN0ggytCCwjhDmlDXyAXcyMfD3T-gYEpoXFB7JSMCzttSxSqk1KxAL2OOeRNuX_kjVm5nywox-PwaNdKIRb4Ty7Ojhhvf1W_9iM82zBVN08
+https://dogus.daioncdn.net/startv/startv_360p.m3u8?token=ZFJVajVIeExBZ0s5d00zbFdGa21wWWs3Y2lXdS9iUDZETWRtSDg4UytEQT0=&sid=8zss2mxgqvxy&app=1740db13-3ee9-4858-8d2c-b1a9cfaa3718&ce=3
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/tr/thumb/3/37/Euro_Star_logosu.png/250px-Euro_Star_logosu.png" aspect-ratio="original",Euro Star
-https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live.m3u8?st=smNcv8R8QegiCXF40-AKkQ&e=1797098673
+https://dogusdyg-eurostar.lg.mncdn.com/dogusdyg_eurostar/live_480p900000kbps/index.m3u8?st=RTNpLd-fqad0U8BlVC4S8g&e=1797105922
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/NOW_TV_%28Turkey%29_wordmark-red.svg/250px-NOW_TV_%28Turkey%29_wordmark-red.svg.png" aspect-ratio="original",NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 aspect-ratio="original",Kanal 7 Avrupa
 https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://beyaztv.com.tr/images/logo.png&w=250" aspect-ratio="original",Beyaz TV
-https://beyaztv.daioncdn.net/beyaztv/beyaztv.m3u8?app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3&ppid=159e49386628a73ed0101dbad5accf0d&dfp_paln=AQzzBGQEd46ylOXPkDlYxn0EKSIX5pZJ6dCF9_kYH8X7MILUulnMwcTS-HNDsOnPUoXFfX1rccHvKfJjx44ZFcyw5vuw5YS0TGp7qSyIiuBrsGvecmMUsq0HsIs_4FDyYWsJbmDTZ8RL2gJMVI-LaU3nijK45nTBZTcuo67oGJnIhpo8ZjTuJi0JV3zt9HRwhRHhyqtqBd6fB9-Bh7oqOqFbyfgqoPLDbYCGX1RY6Z20jASqUk9UdH93h90rrLC90fKwjWh8ZvdoLDwxOeAm0wpvtcCScMULz_fm3olVwrgQoTofnc8RpXG8MNkpqx84FyKDYYtzT92esxCn5KdcQkU5blU23EdfSjKz88z08j2Ak0ZdJH7HVJSVBPkQtmqqL3J7_rrtZVSxG4EKRuHqUN82LseOswTcCJZ6eBLoRHuk6tflJN-62R3kwiUgx10bPe-0MwYlUOZyxUFDrZgIRrg6IF14hy66LYrZwrnGM0Zz1QEuBkYFx95KBDGWlCN93TIQIB1T1PvTBL8M73ljCWiMdYW-UzWG21fU9ORl-LMv_RYZ9jQpUX9f6HsBh_dyMdAz2Y5155DJTRRmOHcsuL7VcMWoHsZY_cNMLP9WbimShyHPhLWxw2ngrQOro_mBsrftkslj5pefJbLcJdQwwO8NjgHC9YZBd_xEr5MJ_zm5VEaTpULV43d9ZCEedzBTL-0_rbRrdRXWTZXm34EVzTPA7bGil3QdNv44ubo3t_WLlLpXgfixJjml5hnI3GEPJtthcmQVHezmrwoMXyESmHWKSl3z64ooESEA6U8ZFeAbDK6jZIzJ4G_zCvCRjHCHuCBdMHRFDXtJAAV4NkcLd3Swq6aLJ4tGG64zwwhPj4O7sfEsCgl1dktZkdYL0SEyXPGALp7vHHFJkBSdVKb1wS8U9pr230aF2s381-UW8OlERKQc6iANrdXnGYfrRU6cY3Hc12dzqIKqGYW7pv8uViskBhB0AgozbM-buW6qXvEUBkBcj0JW3roo0f8OZStQ6XwCKUH2EebCHCWdmWE-1kA_yGU5i11th0uptwDgA3H8LdQaQ3qmvfH23n4eu9ZSIkiT_MzAeF_i
+https://beyaztv.daioncdn.net/beyaztv/beyaztv_480p.m3u8?&sid=8zss6wrgpmxl&app=fcd5c66b-da9d-44ba-a410-4f34805c397d&ce=3
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fwww.yirmidort.tv%2Fassets%2Fheader%2FlogoWhite.png&w=250&output=webp" aspect-ratio="original",TV 24
 https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/NTV_%28Turkey%29_logo.svg/250px-NTV_%28Turkey%29_logo.svg.png" aspect-ratio="original",NTV
@@ -56,7 +56,7 @@ https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-b
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://static.wikia.nocookie.net/logopedia/images/3/37/360-tr.png/revision/latest?cb=20220108145523&w=250" aspect-ratio="original",360 TV
 https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/TRT_Haber_kurumsal_logo_%282013-2020%29.png/250px-TRT_Haber_kurumsal_logo_%282013-2020%29.png" aspect-ratio="original",TRT Haber
-https://tv-trthaber.medya.trt.com.tr/master_1080.m3u8
+https://tv-trthaber.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcROTIVbojc-mOIxJ6tvyaUXXlk_AXF0AQL8RzWnWQburg%26s%3D10&w=250&output=webp" aspect-ratio="original",Tivi 6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcTIoHKbWp3s90_cPxYcJTFzvDaDNcN0pfYFxCt79WhAzA%26s&w=250&output=webp" aspect-ratio="original",TV 4
@@ -74,9 +74,9 @@ https://yayin1.canlitv.fun/canlitv/yabantv.stream/chunklist_w1077003743.m3u8?has
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F25%2FDMAX_Logo_16_05_2011.jpg&w=250&output=webp" aspect-ratio="original",DMAX Türkiye
 https://yayin2.canlitv.fun/live/dmax.stream/chunklist_w2095133286.m3u8?hash=4b1c6f1b26a8f5c00d2f4cc01662890f
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://static.dreamturk.com.tr/assets/dist/images/dream-turk-logoV2.png&w=250" aspect-ratio="original",Dream Turk
-https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8?&live=true&app=com.dreamturk&st=Ns1lGNRBTWlkHnhra-o6wA&e=1797023223
+https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/track_4_1250/playlist.m3u8?&live=true&app=com.dreamturk&st=Vdp97OrgOY7EkA12vHKeVA&e=1797030467
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://www.numberone.com.tr/wp-content/uploads/2021/10/yeni-logonr1.png&w=250" aspect-ratio="original",NR 1 Turk
-https://number1.radyotvonline.net/hls/play/number1_turk_tv.m3u8
+https://number1.radyotvonline.net/hls/play/number1_turk_tv.m3u8?UserCode=273d7cf7-50ba-40ba-b716-a44282087668
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://cdn-i.pr.trt.com.tr/trtcocuk/trtcocuk-logo.svg&w=250&format=png" aspect-ratio="original",TRT Cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcRHwAhOhF6GFnaPZUoingWfpJEm4mAkwv8udF1IvJ6M6g%26s%3D10&w=250&output=webp" aspect-ratio="original",Minika GO
@@ -86,19 +86,19 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_72
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fba%2FCartoon_Network.svg&w=250&output=webp" aspect-ratio="original",Cartoon Network Türkiye
 https://yayin2.canlitv.fun/live/cartoon-network.stream/chunklist_w972762167.m3u8?hash=4b1c6f1b26a8f5c00d2f4cc01662890f
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Rossiya-1_Logo.svg/1280px-Rossiya-1_Logo.svg.png&w=250" aspect-ratio="original",Россия 1
-https://river-3-370.rtbcdn.ru/stream/genetta-302.m9.rutube.ru/ic2yx4wrfJSl3Sk86b3Cdw/1797617276/2742a3c42be661ea732705f80adb7bdd/1080p_stream.m3u8
+https://bl.rutube.ru/livestream/2742a3c42be661ea732705f80adb7bdd/index.m3u8?s=TeTQVbdVzuPYXz8P83FSsg&e=2097019718&scheme=https
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwEh1y_xdq4L0p_s4f6olTcplgRn4Jl4ReFLYbQOaWIg&s&w=250" aspect-ratio="original",Первый канал
-https://river-3-3110.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/gVmVrkT5utrNJiIOR7bmmw/1797617297/c58f502c7bb34a8fcdd976b221fca292/720p_stream.m3u8
+https://river-3-3123.rtbcdn.ru/stream/genetta-311.m9.rutube.ru/4fuyTf-2LA3ZpmhpRpTmCA/1797624536/c58f502c7bb34a8fcdd976b221fca292/720p_stream.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/ru/thumb/6/68/%D0%9C%D0%B8%D1%80_%D0%A2%D0%92_logo.png/250px-%D0%9C%D0%B8%D1%80_%D0%A2%D0%92_logo.png&w=250" aspect-ratio="original",МИР 24
 https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff1%2FRBK_logo.svg%2F3840px-RBK_logo.svg.png&w=250&output=webp" aspect-ratio="original",РБК
 https://online-video.rbc.ru/online/rbctv_1080p/index.m3u8
 #EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/user/1f/ec/1fec36d83dfaabbf819c84a5cb044858.jpg?size=s" aspect-ratio="original",НТВ
-https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=A74vr9hBszBoFbnC6S7loQ&e=2097012525&scheme=https
+https://river-3-3122.rtbcdn.ru/stream/genetta-315.m9.rutube.ru/HacCcDkNr3DQXgznHMrXhg/1797624566/c37cd74192c6bc3d6cd6077c0c4fd686/720p_stream.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fstatic.wikia.nocookie.net%2Ftvpedia%2Fimages%2F7%2F71%2F%25D0%259D%25D0%25A2%25D0%2592_%25D0%259C%25D0%25B8%25D1%2580_%2528%25D1%2581_2010%252C_%25D0%25B7%25D0%25B5%25D0%25BB%25D1%2591%25D0%25BD%25D1%258B%25D0%25B9_%25D1%2584%25D0%25BE%25D0%25BD%2529.svg%2Frevision%2Flatest%2Fscale-to-width-down%2F200%3Fcb%3D20201214164414%26path-prefix%3Dru&w=250&output=webp" aspect-ratio="original",НТВ Мир
 https://streaming.thestream.cyou/live/213.m3u8
 #EXTINF:-1 tvg-logo="https://pic.rtbcdn.ru/user/dd/0e/dd0e078410ed58d778b38164b3ccdc0d.jpg?size=s" aspect-ratio="original",Суббота
-https://river-3-358.rtbcdn.ru/stream/genetta-319.m9.rutube.ru/U5eNss2xmj7WARFSgc4LcA/1797617344/310744c10a5809da38aa445c952976da/1080p_stream.m3u8
+https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=nzkaK7e_tbfwINGhtDlMvQ&e=2097019781&scheme=https
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://upload.wikimedia.org/wikipedia/commons/2/20/2018_Animal_Planet_logo.svg&w=250" aspect-ratio="original",Animal Planet HD
 https://cdn.rostelekom-cdn.sbs/live/UJw5brwLnWZ9MxSG.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7d%2FDa_vinci_learning_logo.jpg&w=250&output=webp" aspect-ratio="original",Da Vinci Learning
@@ -178,7 +178,7 @@ https://stream3.cinerama.uz/1427/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcRu90KGLThsoHkQmJsBMiTKEDBvBB9GGmVs0_wAwtYyDQ%26s%3D10&w=250&output=webp" aspect-ratio="original",Успех
 https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbNRDrjRDKEJdaypnmg-uVj5CwXqGj1zCFtv36pp669w&s=10&w=250" aspect-ratio="original",Match TV
-https://river-3-361.rtbcdn.ru/stream/genetta-408.ntv.rutube.ru/4S-yWivAGt-5pqpURo3gNw/1797617381/11bbbec75a2ceb8cf446ad16813c6eec/360p_stream.m3u8
+https://river-3-378.rtbcdn.ru/stream/genetta-408.ntv.rutube.ru/Rn9ye4If6qCZzJzdilJK1g/1797624613/11bbbec75a2ceb8cf446ad16813c6eec/360p_stream.m3u8
 #EXTINF:-1 tvg-logo="https://wsrv.nl/?url=https://images.seeklogo.com/logo-png/40/1/eurosport-logo-png_seeklogo-407861.png&w=250" aspect-ratio="original",Eurosport 1
 https://cdn.rostelekom-cdn.sbs/live/C_1ovRmZoDQ5yaYV.m3u8
 #EXTINF:-1 tvg-logo="https://images.weserv.nl/?url=https://ritsatv.ru/files/poster/original/900968.jpg&w=250" aspect-ratio="original",Eurosport 2
